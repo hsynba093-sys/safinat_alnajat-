@@ -29,15 +29,8 @@ class SafinatAlNajatApp extends StatelessWidget {
         darkMode: app.darkMode,
         themeId: app.theme,
       ),
-      locale: Locale(app.language),
+      locale: const Locale('ar'),
       supportedLocales: const [Locale('ar'), Locale('en')],
-      builder: (context, child) {
-        return Directionality(
-          textDirection:
-              app.language == 'ar' ? TextDirection.rtl : TextDirection.ltr,
-          child: child!,
-        );
-      },
       home: const HomeScreen(),
     );
   }
