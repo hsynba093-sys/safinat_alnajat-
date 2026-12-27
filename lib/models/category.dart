@@ -1,7 +1,7 @@
 class Category {
   final String id;
-  final String name;
-  final String icon;
+  String name;
+  String icon;
   final bool isDefault;
   int count;
 
